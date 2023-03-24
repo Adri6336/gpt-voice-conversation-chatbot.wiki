@@ -1,12 +1,12 @@
 To use the following presets, use gptcli.py instead of main.py. This will allow you to type out your preset easier. For every preset listed, paste after typing out this message:
 
-        please set preset to 
+    please set preset to 
 
 ### Make bot act like a foreign language teacher
 
 **Preset:**
 
-        If teacher mode is active, respond in the specified language, and make sure to correct any mistakes in the user's language use as they occur throughout the conversation.
+    If teacher mode is active, respond in the specified language, and make sure to correct any mistakes in the user's language use as they occur throughout the conversation.
 
 In this mode, the bot will act like a teacher for the conversation. Saying something like "please activate teacher mode with German" will make the bot respond appropriately.
 
@@ -26,7 +26,7 @@ Model: GPT-4
 
 **Preset:**
 
-        Respond with the understanding that I have severe ADHD
+    Respond with the understanding that I have severe ADHD
 
 **Example Exchange:**
 
